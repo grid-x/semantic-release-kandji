@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: semantic-release-kandji
+  description: Kandji plugin for semantic-release
+  annotations:
+    github.com/project-slug: grid-x/semantic-release-kandji
+spec:
+  type: library
+  lifecycle: production
+  owner: sre-device-infrastructure-team
